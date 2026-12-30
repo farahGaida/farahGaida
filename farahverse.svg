@@ -1,246 +1,138 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 480" width="1100" height="480" role="img" aria-labelledby="title desc">
-<title id="title">The Farahverse — Farah Gaida</title>
-<desc id="desc">Software and AI engineer. An animated constellation connects projects in computer vision, language AI, deep learning, connected systems and web engineering.</desc>
-<defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0C1726"/><stop offset="1" stop-color="#070C16"/></linearGradient>
- <radialGradient id="nebula"><stop stop-color="#2D6472" stop-opacity=".33"/><stop offset="1" stop-color="#11172B" stop-opacity="0"/></radialGradient>
- <radialGradient id="core"><stop stop-color="#244B59"/><stop offset=".8" stop-color="#14283C"/><stop offset="1" stop-color="#102234"/></radialGradient>
- <linearGradient id="name" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#F3F5EF"/><stop offset="1" stop-color="#A4E5D9"/></linearGradient>
- <clipPath id="clip"><rect width="1100" height="480" rx="26"/></clipPath>
- <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#85B5C6" stroke-opacity=".045" stroke-width="1" fill="none"/></pattern>
-</defs>
-<g clip-path="url(#clip)" font-family="Arial, Helvetica, sans-serif">
- <rect width="1100" height="480" fill="url(#bg)"/>
- <rect width="1100" height="480" fill="url(#grid)"/>
- <ellipse cx="798" cy="235" rx="380" ry="290" fill="url(#nebula)"/>
- <circle cx="248" cy="32" r="1" fill="#75A3B1" opacity="0.18"/>
-<circle cx="229" cy="366" r="0.5" fill="#F2DDAC" opacity="0.25"/>
-<circle cx="81" cy="67" r="0.7" fill="#75A3B1" opacity="0.28"/>
-<circle cx="74" cy="307" r="0.7" fill="#F2DDAC" opacity="0.32"/>
-<circle cx="879" cy="132" r="1.3" fill="#F2DDAC" opacity="0.20"/>
-<circle cx="33" cy="408" r="0.7" fill="#F2DDAC" opacity="0.25"/>
-<circle cx="589" cy="99" r="0.7" fill="#BFE4E8" opacity="0.14"/>
-<circle cx="798" cy="69" r="1" fill="#BFE4E8" opacity="0.31"/>
-<circle cx="108" cy="393" r="1.3" fill="#F2DDAC" opacity="0.15"/>
-<circle cx="795" cy="60" r="1" fill="#F2DDAC" opacity="0.31"/>
-<circle cx="760" cy="315" r="0.7" fill="#F2DDAC" opacity="0.13"/>
-<circle cx="486" cy="415" r="1" fill="#75A3B1" opacity="0.39"/>
-<circle cx="226" cy="214" r="1" fill="#BFE4E8" opacity="0.32"/>
-<circle cx="767" cy="103" r="1" fill="#BFE4E8" opacity="0.18"/>
-<circle cx="566" cy="379" r="0.5" fill="#F2DDAC" opacity="0.32"/>
-<circle cx="521" cy="103" r="1.3" fill="#BFE4E8" opacity="0.20"/>
-<circle cx="469" cy="370" r="1" fill="#75A3B1" opacity="0.19"/>
-<circle cx="85" cy="432" r="1" fill="#BFE4E8" opacity="0.20"/>
-<circle cx="452" cy="310" r="1" fill="#75A3B1" opacity="0.33"/>
-<circle cx="830" cy="349" r="1.3" fill="#75A3B1" opacity="0.20"/>
-<circle cx="525" cy="401" r="1" fill="#F2DDAC" opacity="0.30"/>
-<circle cx="837" cy="205" r="0.7" fill="#75A3B1" opacity="0.28"/>
-<circle cx="206" cy="406" r="0.5" fill="#75A3B1" opacity="0.16"/>
-<circle cx="347" cy="425" r="1.3" fill="#F2DDAC" opacity="0.13"/>
-<circle cx="801" cy="325" r="1.3" fill="#F2DDAC" opacity="0.19"/>
-<circle cx="43" cy="368" r="0.5" fill="#F2DDAC" opacity="0.40"/>
-<circle cx="566" cy="413" r="1" fill="#75A3B1" opacity="0.21"/>
-<circle cx="343" cy="252" r="0.5" fill="#F2DDAC" opacity="0.40"/>
-<circle cx="559" cy="276" r="0.7" fill="#F2DDAC" opacity="0.41"/>
-<circle cx="631" cy="450" r="0.7" fill="#75A3B1" opacity="0.23"/>
-<circle cx="350" cy="296" r="0.5" fill="#F2DDAC" opacity="0.22"/>
-<circle cx="59" cy="77" r="1" fill="#BFE4E8" opacity="0.19"/>
-<circle cx="513" cy="310" r="0.5" fill="#75A3B1" opacity="0.35"/>
-<circle cx="161" cy="409" r="0.7" fill="#75A3B1" opacity="0.33"/>
-<circle cx="358" cy="155" r="1.3" fill="#75A3B1" opacity="0.42"/>
-<circle cx="431" cy="385" r="1" fill="#BFE4E8" opacity="0.44"/>
-<circle cx="784" cy="244" r="1.3" fill="#75A3B1" opacity="0.19"/>
-<circle cx="151" cy="193" r="0.5" fill="#F2DDAC" opacity="0.29"/>
-<circle cx="471" cy="23" r="0.5" fill="#F2DDAC" opacity="0.32"/>
-<circle cx="488" cy="54" r="0.5" fill="#BFE4E8" opacity="0.13"/>
-<circle cx="507" cy="162" r="1.3" fill="#75A3B1" opacity="0.29"/>
-<circle cx="988" cy="144" r="1.3" fill="#BFE4E8" opacity="0.17"/>
-<circle cx="218" cy="357" r="1.3" fill="#BFE4E8" opacity="0.25"/>
-<circle cx="976" cy="393" r="0.5" fill="#F2DDAC" opacity="0.33"/>
-<circle cx="221" cy="51" r="1.3" fill="#F2DDAC" opacity="0.22"/>
-<circle cx="243" cy="147" r="0.7" fill="#75A3B1" opacity="0.29"/>
-<circle cx="307" cy="236" r="0.7" fill="#BFE4E8" opacity="0.26"/>
-<circle cx="174" cy="246" r="0.5" fill="#75A3B1" opacity="0.33"/>
-<circle cx="50" cy="67" r="0.7" fill="#75A3B1" opacity="0.24"/>
-<circle cx="1005" cy="129" r="1.3" fill="#75A3B1" opacity="0.16"/>
-<circle cx="24" cy="219" r="1" fill="#BFE4E8" opacity="0.20"/>
-<circle cx="1016" cy="99" r="0.7" fill="#BFE4E8" opacity="0.18"/>
-<circle cx="139" cy="316" r="0.5" fill="#F2DDAC" opacity="0.21"/>
-<circle cx="122" cy="319" r="1.3" fill="#F2DDAC" opacity="0.41"/>
-<circle cx="342" cy="49" r="0.5" fill="#75A3B1" opacity="0.13"/>
-<circle cx="159" cy="365" r="0.7" fill="#BFE4E8" opacity="0.15"/>
-<circle cx="524" cy="316" r="0.5" fill="#F2DDAC" opacity="0.14"/>
-<circle cx="667" cy="153" r="0.7" fill="#F2DDAC" opacity="0.35"/>
-<circle cx="508" cy="155" r="1.3" fill="#75A3B1" opacity="0.33"/>
-<circle cx="634" cy="254" r="1" fill="#75A3B1" opacity="0.11"/>
-<circle cx="224" cy="57" r="0.7" fill="#F2DDAC" opacity="0.20"/>
-<circle cx="734" cy="55" r="0.7" fill="#BFE4E8" opacity="0.20"/>
-<circle cx="917" cy="446" r="1" fill="#F2DDAC" opacity="0.43"/>
-<circle cx="36" cy="361" r="1" fill="#F2DDAC" opacity="0.14"/>
-<circle cx="295" cy="155" r="0.5" fill="#75A3B1" opacity="0.35"/>
-<circle cx="338" cy="159" r="1" fill="#F2DDAC" opacity="0.18"/>
-<circle cx="722" cy="124" r="1" fill="#F2DDAC" opacity="0.27"/>
-<circle cx="124" cy="67" r="1.3" fill="#BFE4E8" opacity="0.12"/>
-<circle cx="703" cy="414" r="0.7" fill="#F2DDAC" opacity="0.43"/>
-<circle cx="350" cy="399" r="1.3" fill="#F2DDAC" opacity="0.34"/>
-<circle cx="39" cy="77" r="0.5" fill="#F2DDAC" opacity="0.41"/>
-<circle cx="93" cy="447" r="1" fill="#F2DDAC" opacity="0.29"/>
-<circle cx="900" cy="85" r="0.5" fill="#BFE4E8" opacity="0.23"/>
-<circle cx="101" cy="203" r="0.7" fill="#F2DDAC" opacity="0.19"/>
-<circle cx="230" cy="201" r="1.3" fill="#F2DDAC" opacity="0.36"/>
-<circle cx="504" cy="103" r="0.7" fill="#BFE4E8" opacity="0.12"/>
-<circle cx="700" cy="420" r="1.3" fill="#F2DDAC" opacity="0.40"/>
-<circle cx="528" cy="156" r="0.7" fill="#F2DDAC" opacity="0.15"/>
-<circle cx="99" cy="459" r="1.3" fill="#75A3B1" opacity="0.18"/>
-<circle cx="962" cy="199" r="1" fill="#75A3B1" opacity="0.18"/>
-<circle cx="415" cy="224" r="1" fill="#BFE4E8" opacity="0.40"/>
-<circle cx="591" cy="199" r="1.3" fill="#F2DDAC" opacity="0.43"/>
-<circle cx="698" cy="34" r="0.5" fill="#BFE4E8" opacity="0.17"/>
-<circle cx="563" cy="39" r="0.5" fill="#F2DDAC" opacity="0.25"/>
-<circle cx="662" cy="243" r="0.5" fill="#BFE4E8" opacity="0.41"/>
-<circle cx="409" cy="150" r="0.5" fill="#F2DDAC" opacity="0.25"/>
-<circle cx="423" cy="206" r="1.3" fill="#75A3B1" opacity="0.42"/>
-<circle cx="696" cy="339" r="1" fill="#F2DDAC" opacity="0.39"/>
-<circle cx="635" cy="279" r="1" fill="#F2DDAC" opacity="0.24"/>
-<circle cx="844" cy="376" r="1" fill="#F2DDAC" opacity="0.15"/>
-<circle cx="881" cy="360" r="1.3" fill="#F2DDAC" opacity="0.36"/>
-<circle cx="376" cy="335" r="1" fill="#BFE4E8" opacity="0.29"/>
-<circle cx="20" cy="175" r="1" fill="#75A3B1" opacity="0.25"/>
-<circle cx="679" cy="258" r="1.3" fill="#BFE4E8" opacity="0.33"/>
-<circle cx="1066" cy="262" r="0.7" fill="#F2DDAC" opacity="0.14"/>
-<circle cx="1075" cy="359" r="1" fill="#75A3B1" opacity="0.38"/>
-<circle cx="501" cy="364" r="1" fill="#75A3B1" opacity="0.38"/>
-<circle cx="321" cy="32" r="0.5" fill="#75A3B1" opacity="0.43"/>
-<circle cx="169" cy="253" r="1.3" fill="#F2DDAC" opacity="0.30"/>
-<circle cx="806" cy="273" r="1.3" fill="#75A3B1" opacity="0.16"/>
-<circle cx="31" cy="404" r="0.5" fill="#BFE4E8" opacity="0.18"/>
-<circle cx="1080" cy="257" r="0.5" fill="#F2DDAC" opacity="0.19"/>
-<circle cx="268" cy="253" r="0.7" fill="#BFE4E8" opacity="0.33"/>
-<circle cx="669" cy="406" r="1.3" fill="#F2DDAC" opacity="0.38"/>
-<circle cx="1053" cy="238" r="1.3" fill="#75A3B1" opacity="0.36"/>
-<circle cx="992" cy="250" r="1" fill="#75A3B1" opacity="0.39"/>
-<circle cx="587" cy="412" r="1.3" fill="#F2DDAC" opacity="0.19"/>
-<circle cx="920" cy="59" r="1" fill="#75A3B1" opacity="0.20"/>
-<circle cx="674" cy="296" r="0.5" fill="#75A3B1" opacity="0.16"/>
-<circle cx="804" cy="375" r="0.7" fill="#F2DDAC" opacity="0.18"/>
-<circle cx="869" cy="228" r="1" fill="#F2DDAC" opacity="0.26"/>
-<circle cx="147" cy="125" r="1.3" fill="#BFE4E8" opacity="0.41"/>
-<circle cx="60" cy="458" r="1.3" fill="#BFE4E8" opacity="0.11"/>
-<circle cx="740" cy="172" r="1.3" fill="#BFE4E8" opacity="0.29"/>
-<circle cx="471" cy="269" r="0.7" fill="#BFE4E8" opacity="0.25"/>
-<circle cx="79" cy="219" r="1" fill="#F2DDAC" opacity="0.33"/>
-<circle cx="848" cy="390" r="0.7" fill="#BFE4E8" opacity="0.41"/>
-<circle cx="75" cy="221" r="0.5" fill="#75A3B1" opacity="0.32"/>
-<circle cx="297" cy="256" r="0.7" fill="#75A3B1" opacity="0.20"/>
-<circle cx="690" cy="128" r="1.3" fill="#BFE4E8" opacity="0.22"/>
-<circle cx="796" cy="162" r="1.3" fill="#BFE4E8" opacity="0.39"/>
-<circle cx="983" cy="29" r="0.5" fill="#BFE4E8" opacity="0.18"/>
-<circle cx="160" cy="419" r="0.5" fill="#75A3B1" opacity="0.42"/>
-<circle cx="428" cy="449" r="0.5" fill="#F2DDAC" opacity="0.16"/>
-<circle cx="278" cy="262" r="0.5" fill="#F2DDAC" opacity="0.42"/>
-<circle cx="972" cy="378" r="1" fill="#BFE4E8" opacity="0.17"/>
-<circle cx="254" cy="418" r="0.7" fill="#BFE4E8" opacity="0.15"/>
-<circle cx="72" cy="179" r="1.3" fill="#BFE4E8" opacity="0.42"/>
-<circle cx="426" cy="58" r="0.7" fill="#75A3B1" opacity="0.34"/>
-<circle cx="637" cy="455" r="0.5" fill="#F2DDAC" opacity="0.37"/>
-<circle cx="731" cy="292" r="1.3" fill="#F2DDAC" opacity="0.23"/>
-<circle cx="1056" cy="351" r="1" fill="#75A3B1" opacity="0.39"/>
-<circle cx="1023" cy="74" r="1.3" fill="#BFE4E8" opacity="0.32"/>
-<circle cx="961" cy="382" r="0.7" fill="#BFE4E8" opacity="0.17"/>
-<circle cx="573" cy="335" r="1.3" fill="#BFE4E8" opacity="0.25"/>
-<circle cx="569" cy="185" r="0.7" fill="#75A3B1" opacity="0.20"/>
-<circle cx="943" cy="144" r="1.3" fill="#F2DDAC" opacity="0.31"/>
-<circle cx="796" cy="192" r="0.5" fill="#BFE4E8" opacity="0.39"/>
-<circle cx="392" cy="269" r="0.7" fill="#BFE4E8" opacity="0.37"/>
-<circle cx="717" cy="163" r="1" fill="#F2DDAC" opacity="0.11"/>
-<circle cx="411" cy="63" r="0.7" fill="#F2DDAC" opacity="0.24"/>
-<circle cx="512" cy="373" r="1.3" fill="#F2DDAC" opacity="0.34"/>
-<circle cx="937" cy="425" r="0.5" fill="#75A3B1" opacity="0.21"/>
-<circle cx="848" cy="374" r="0.7" fill="#BFE4E8" opacity="0.33"/>
-<circle cx="775" cy="262" r="1" fill="#BFE4E8" opacity="0.44"/>
-<circle cx="697" cy="200" r="1.3" fill="#BFE4E8" opacity="0.21"/>
-<circle cx="492" cy="81" r="0.7" fill="#BFE4E8" opacity="0.15"/>
-<circle cx="399" cy="118" r="0.7" fill="#F2DDAC" opacity="0.27"/>
-<circle cx="599" cy="71" r="0.7" fill="#BFE4E8" opacity="0.19"/>
-<circle cx="387" cy="174" r="0.5" fill="#F2DDAC" opacity="0.29"/>
- <rect x="1" y="1" width="1098" height="478" rx="25" fill="none" stroke="#284255" stroke-width="2"/>
- <path d="M48 65 H510" stroke="#59768B" opacity=".43"/>
- <circle cx="48" cy="43" r="4" fill="#9FE9D8"/>
- <text x="61" y="47" font-size="12" letter-spacing="3.2" fill="#A3D9D6" font-weight="700">THE FARAHVERSE</text>
- <text x="48" y="144" font-size="72" letter-spacing="-2.4" font-weight="700" fill="url(#name)">Farah</text>
- <text x="48" y="213" font-size="72" letter-spacing="-2.4" font-weight="700" fill="url(#name)">Gaida</text>
- <text x="51" y="260" font-size="22" letter-spacing=".3" fill="#D3E5E9">Software &amp; AI Engineer</text>
- <path d="M51 283H357" stroke="#7EBDBD" opacity=".44"/>
- <text x="51" y="315" font-size="17" fill="#A8BCCA">Building intelligent systems</text>
- <text x="51" y="339" font-size="17" fill="#A8BCCA">for real-world challenges.</text>
- <g font-family="monospace" font-size="12" fill="#A7DFD6" letter-spacing=".65">
-   <rect x="51" y="363" width="148" height="30" rx="15" fill="#1A3542" stroke="#42616A" stroke-width=".8"/>
-   <text x="125" y="382" text-anchor="middle">AI ENGINEERING</text>
-   <rect x="208" y="363" width="138" height="30" rx="15" fill="#1A3542" stroke="#42616A" stroke-width=".8"/>
-   <text x="277" y="382" text-anchor="middle">FULL-STACK</text>
- </g>
- <text x="51" y="440" font-size="12" letter-spacing="1.6" fill="#829DAF">BASED IN TUNISIA</text>
- <path d="M509 79V405" stroke="#436274" opacity=".34" stroke-dasharray="2 7"/>
- <g fill="none" stroke="#729CAA" stroke-width="1">
-   <circle cx="780" cy="235" r="152" opacity=".14"/>
-   <circle cx="780" cy="235" r="105" opacity=".24" stroke-dasharray="3 8"/>
-   <ellipse cx="780" cy="235" rx="212" ry="114" transform="rotate(-21 780 235)" opacity=".22"/>
-   <ellipse cx="780" cy="235" rx="204" ry="104" transform="rotate(31 780 235)" opacity=".16" stroke-dasharray="2 6"/>
- </g>
- <g>
- <path d="M 780 235 Q 771.5 137.5 735 80" stroke="#91DFD9" stroke-opacity=".42" stroke-width="1.2" fill="none"/>
- <circle cx="735" cy="80" r="14" fill="#91DFD9" opacity=".09"/>
- <circle cx="735" cy="80" r="7" fill="#112336" stroke="#91DFD9" stroke-width="1.3"/>
- <circle cx="735" cy="80" r="3" fill="#91DFD9"/>
- <circle cx="735" cy="80" r="8" fill="none" stroke="#91DFD9" opacity=".5"><animate attributeName="r" values="8;18;8" dur="5s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="5s" begin="0.0s" repeatCount="indefinite"/></circle>
- <circle r="2.5" fill="#91DFD9"><animateMotion path="M 780 235 Q 771.5 137.5 735 80" dur="3.3s" repeatCount="indefinite"/></circle>
- <text x="735" y="34" font-size="10.5" fill="#91DFD9" font-weight="600" letter-spacing="1.25" text-anchor="middle">COMPUTER VISION</text>
- <text x="735" y="53" font-size="17" fill="#E8F0F4" font-weight="500" text-anchor="middle">Etika Vision</text>
- </g><g>
- <path d="M 780 235 Q 884.0 172.5 960 150" stroke="#C6ACFF" stroke-opacity=".42" stroke-width="1.2" fill="none"/>
- <circle cx="960" cy="150" r="14" fill="#C6ACFF" opacity=".09"/>
- <circle cx="960" cy="150" r="7" fill="#112336" stroke="#C6ACFF" stroke-width="1.3"/>
- <circle cx="960" cy="150" r="3" fill="#C6ACFF"/>
- <circle cx="960" cy="150" r="8" fill="none" stroke="#C6ACFF" opacity=".5"><animate attributeName="r" values="8;18;8" dur="5s" begin="0.42s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="5s" begin="0.42s" repeatCount="indefinite"/></circle>
- <circle r="2.5" fill="#C6ACFF"><animateMotion path="M 780 235 Q 884.0 172.5 960 150" dur="3.6999999999999997s" repeatCount="indefinite"/></circle>
- <text x="1026" y="111" font-size="10.5" fill="#C6ACFF" font-weight="600" letter-spacing="1.25" text-anchor="end">LANGUAGE AI</text>
- <text x="1026" y="130" font-size="17" fill="#E8F0F4" font-weight="500" text-anchor="end">Marie AI</text>
- </g><g>
- <path d="M 780 235 Q 892.0 266.0 976 337" stroke="#E9B975" stroke-opacity=".42" stroke-width="1.2" fill="none"/>
- <circle cx="976" cy="337" r="14" fill="#E9B975" opacity=".09"/>
- <circle cx="976" cy="337" r="7" fill="#112336" stroke="#E9B975" stroke-width="1.3"/>
- <circle cx="976" cy="337" r="3" fill="#E9B975"/>
- <circle cx="976" cy="337" r="8" fill="none" stroke="#E9B975" opacity=".5"><animate attributeName="r" values="8;18;8" dur="5s" begin="0.84s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="5s" begin="0.84s" repeatCount="indefinite"/></circle>
- <circle r="2.5" fill="#E9B975"><animateMotion path="M 780 235 Q 892.0 266.0 976 337" dur="4.1s" repeatCount="indefinite"/></circle>
- <text x="1041" y="370" font-size="10.5" fill="#E9B975" font-weight="600" letter-spacing="1.25" text-anchor="end">DEEP LEARNING</text>
- <text x="1041" y="389" font-size="17" fill="#E8F0F4" font-weight="500" text-anchor="end">Crowd Anomaly</text>
- </g><g>
- <path d="M 780 235 Q 780.5 298.0 753 401" stroke="#B5D688" stroke-opacity=".42" stroke-width="1.2" fill="none"/>
- <circle cx="753" cy="401" r="14" fill="#B5D688" opacity=".09"/>
- <circle cx="753" cy="401" r="7" fill="#112336" stroke="#B5D688" stroke-width="1.3"/>
- <circle cx="753" cy="401" r="3" fill="#B5D688"/>
- <circle cx="753" cy="401" r="8" fill="none" stroke="#B5D688" opacity=".5"><animate attributeName="r" values="8;18;8" dur="5s" begin="1.26s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="5s" begin="1.26s" repeatCount="indefinite"/></circle>
- <circle r="2.5" fill="#B5D688"><animateMotion path="M 780 235 Q 780.5 298.0 753 401" dur="4.5s" repeatCount="indefinite"/></circle>
- <text x="753" y="435" font-size="10.5" fill="#B5D688" font-weight="600" letter-spacing="1.25" text-anchor="middle">CONNECTED SYSTEMS</text>
- <text x="753" y="454" font-size="17" fill="#E8F0F4" font-weight="500" text-anchor="middle">Hani m3ak</text>
- </g><g>
- <path d="M 780 235 Q 702.0 262.5 596 330" stroke="#7EB8ED" stroke-opacity=".42" stroke-width="1.2" fill="none"/>
- <circle cx="596" cy="330" r="14" fill="#7EB8ED" opacity=".09"/>
- <circle cx="596" cy="330" r="7" fill="#112336" stroke="#7EB8ED" stroke-width="1.3"/>
- <circle cx="596" cy="330" r="3" fill="#7EB8ED"/>
- <circle cx="596" cy="330" r="8" fill="none" stroke="#7EB8ED" opacity=".5"><animate attributeName="r" values="8;18;8" dur="5s" begin="1.68s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="5s" begin="1.68s" repeatCount="indefinite"/></circle>
- <circle r="2.5" fill="#7EB8ED"><animateMotion path="M 780 235 Q 702.0 262.5 596 330" dur="4.9s" repeatCount="indefinite"/></circle>
- <text x="563" y="369" font-size="10.5" fill="#7EB8ED" font-weight="600" letter-spacing="1.25" text-anchor="middle">WEB ENGINEERING</text>
- <text x="563" y="388" font-size="17" fill="#E8F0F4" font-weight="500" text-anchor="middle">Full-Stack</text>
- </g>
- <g>
-   <circle cx="780" cy="235" r="68" fill="#8DDCCE" opacity=".045"/>
-   <circle cx="780" cy="235" r="57" fill="none" stroke="#9DE7D7" stroke-opacity=".22"/>
-   <circle cx="780" cy="235" r="45" fill="url(#core)" stroke="#A2EDE0" stroke-width="1.5"/>
-   <circle cx="780" cy="235" r="52" fill="none" stroke="#9DE7D7" stroke-width="1.4" stroke-dasharray="65 262">
-     <animateTransform attributeName="transform" type="rotate" from="0 780 235" to="360 780 235" dur="16s" repeatCount="indefinite"/>
-   </circle>
-   <text x="780" y="243" text-anchor="middle" font-size="28" font-weight="700" letter-spacing="2" fill="#C7FAED">FG</text>
- </g>
- </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510" role="img" aria-labelledby="title desc">
+  <title id="title">Farah's AI Lab</title>
+  <desc id="desc">Farah Gaida, Software and AI Engineer. A digital laboratory with an animated original robot mascot and modules for computer vision, intelligent assistants and full-stack systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#151d2c"/><stop offset="1" stop-color="#080f1b"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#315f71" stop-opacity=".5"/><stop offset="1" stop-color="#172b42" stop-opacity="0"/></radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#f0f7ef"/><stop offset=".52" stop-color="#b8d8d8"/><stop offset="1" stop-color="#708fa7"/></linearGradient>
+    <linearGradient id="darkmetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#233d55"/><stop offset="1" stop-color="#0d1728"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#162c3b"/><stop offset="1" stop-color="#071b26"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#68dbc3"/><stop offset="1" stop-color="#8fcfff"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#70aac0" opacity=".15"/></pattern>
+    <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 5H6" stroke="#b9f8e9" stroke-opacity=".1" stroke-width="1"/></pattern>
+    <clipPath id="frame"><rect width="1120" height="510" rx="26"/></clipPath>
+    <clipPath id="robotEye"><rect x="687" y="157" width="175" height="100" rx="33"/></clipPath>
+    <style>
+      .float {animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .pulse {animation:pulse 2.4s ease-in-out infinite}
+      .blink {animation:blink 7s linear infinite;transform-box:fill-box;transform-origin:center}
+      .scan {animation:scan 3.8s ease-in-out infinite}
+      .trace {stroke-dasharray:8 18;animation:trace 3s linear infinite}
+      @keyframes float {0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+      @keyframes pulse {0%,100%{opacity:.55}50%{opacity:1}}
+      @keyframes blink {0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.12)}}
+      @keyframes scan {0%,100%{transform:translateY(0);opacity:.3}50%{transform:translateY(80px);opacity:.8}}
+      @keyframes trace {to {stroke-dashoffset:-52}}
+      @media (prefers-reduced-motion:reduce){.float,.pulse,.blink,.scan,.trace{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#frame)" font-family="Arial, Helvetica, sans-serif">
+    <rect width="1120" height="510" fill="url(#bg)"/>
+    <rect x="520" width="600" height="400" fill="url(#dots)"/>
+    <ellipse cx="808" cy="225" rx="350" ry="265" fill="url(#halo)"/>
+    <rect x="1" y="1" width="1118" height="508" rx="25" fill="none" stroke="#3a5369" stroke-width="2"/>
+    <path d="M46 62H1074M46 395H1074" stroke="#3f586c"/>
+    <rect x="46" y="29" width="28" height="23" rx="5" fill="#1c3942" stroke="#58c4b6"/>
+    <path d="M57 34v5l-5 8h16l-5-8v-5M56 34h8M55 44h10" fill="none" stroke="#b5f9e7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="85" y="45" font-size="12" font-weight="700" letter-spacing="2.6" fill="#c1f6e6">FARAH GAIDA</text>
+    <text x="1074" y="45" font-size="12" fill="#a6bac7" letter-spacing="1.2" text-anchor="end">SOFTWARE / DATA / AI</text>
+    <g>
+      <text x="46" y="141" font-size="68" fill="#f5f5ed" font-weight="700" letter-spacing="-2.6">Farah's</text>
+      <text x="44" y="232" font-size="106" fill="url(#accent)" font-weight="700" letter-spacing="-5">AI Lab</text>
+      <text x="49" y="279" font-size="23" fill="#e2efee" font-weight="500">Software &amp; AI Engineer</text>
+      <text x="49" y="322" font-size="17.5" fill="#a9c0cc">Where software meets intelligence.</text>
+      <text x="49" y="346" font-size="17.5" fill="#a9c0cc">Turning curiosity into meaningful systems.</text>
+      <path d="M49 369H456" stroke="#52727f"/>
+    </g>
+    <!-- Laboratory workbench: original original mascot and a few informative technical motifs -->
+    <g opacity=".8" stroke="#4b7485" fill="none" stroke-width="1">
+      <path d="M567 112H648L683 147M907 115H1001V156M559 278H610L657 247M916 285H1023V257"/>
+      <path d="M775 99V81H941M777 332V363H1053"/>
+      <path d="M588 103h-20v19m105-11h-16m345 35v20h-20"/>
+      <circle cx="567" cy="112" r="4" fill="#122b39" stroke="#70c8be"/>
+      <circle cx="1001" cy="156" r="4" fill="#122b39" stroke="#70c8be"/>
+      <circle cx="559" cy="278" r="4" fill="#122b39" stroke="#70c8be"/>
+      <circle cx="1023" cy="257" r="4" fill="#122b39" stroke="#70c8be"/>
+    </g>
+    <g stroke="#7be6d1" fill="none" stroke-width="1.4" opacity=".65" class="trace"><path d="M567 112H648L683 147M916 285H1023V257"/></g>
+    <g opacity=".56" stroke="#6da3b4" fill="none">
+      <path d="M561 87h-16v36m501-36h16v36m-517 210v36h16m485 0h16v-36"/>
+      <ellipse cx="777" cy="350" rx="173" ry="35" stroke-dasharray="3 7"/>
+      <ellipse cx="777" cy="350" rx="117" ry="19" stroke="#559eac"/>
+    </g>
+    <!-- Tiny vision panel -->
+    <g>
+      <rect x="553" y="142" width="104" height="102" rx="11" fill="#0d1f30" stroke="#426a83"/>
+      <path d="M567 158h17m-17 0v17m75-17h-17m17 0v17m-75 53h17m-17 0v-17m75 17h-17m17 0v-17" stroke="#89e0d0" stroke-width="1.4" fill="none"/>
+      <path d="M576 201l17-17 13 13 19-22" stroke="#78d7c6" stroke-width="1.7" fill="none"/>
+      <circle cx="626" cy="175" r="4.5" fill="#e6d8aa" class="pulse"/>
+      <text x="605" y="218" text-anchor="middle" font-size="10" fill="#adc3c8" letter-spacing="1">VISION</text>
+    </g>
+    <!-- tiny assistant panel -->
+    <g>
+      <rect x="928" y="160" width="118" height="94" rx="11" fill="#0d1f30" stroke="#426a83"/>
+      <rect x="940" y="175" width="75" height="24" rx="6" fill="#243a55"/>
+      <path d="M949 183h53m-53 8h37" stroke="#b9c8ef" stroke-width="2" stroke-linecap="round"/>
+      <rect x="970" y="207" width="64" height="20" rx="6" fill="#244c50"/>
+      <path d="M980 217h42" stroke="#b7f1d9" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="947" cy="239" r="2.4" fill="#98e0bc" class="pulse"/>
+      <circle cx="955" cy="239" r="2.4" fill="#98e0bc" class="pulse"/>
+      <circle cx="963" cy="239" r="2.4" fill="#98e0bc" class="pulse"/>
+    </g>
+    <!-- Custom floating robot -->
+    <ellipse cx="777" cy="350" rx="86" ry="12" fill="#030c12" opacity=".56"/>
+    <g class="float">
+      <path d="M775 126v-22" stroke="#8ac9cc" stroke-width="3.3" stroke-linecap="round"/>
+      <circle cx="775" cy="101" r="6" fill="#74f4d0" class="pulse"/>
+      <path d="M743 291h66l13 24q-45 35-92 0z" fill="url(#metal)" stroke="#739ea9" stroke-width="1.6"/>
+      <path d="M759 310h35" stroke="#268c8c" stroke-width="3" stroke-linecap="round"/>
+      <rect x="707" y="272" width="138" height="41" rx="20" fill="url(#metal)" stroke="#86a9af" stroke-width="1.3"/>
+      <rect x="714" y="282" width="124" height="17" rx="8.5" fill="#294357"/>
+      <rect x="758" y="286" width="36" height="9" rx="4.5" fill="#67d9c2" class="pulse"/>
+      <path d="M709 282l-24 12m158-12 24 12" stroke="#9dbdca" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="681" cy="297" r="11" fill="#8eafba"/>
+      <circle cx="871" cy="297" r="11" fill="#8eafba"/>
+      <rect x="659" y="173" width="30" height="76" rx="14" fill="#7299aa" stroke="#b5cbd1"/>
+      <rect x="861" y="173" width="30" height="76" rx="14" fill="#7299aa" stroke="#b5cbd1"/>
+      <rect x="670" y="130" width="209" height="153" rx="48" fill="url(#metal)" stroke="#b6d6d8" stroke-width="2"/>
+      <path d="M699 147q-20 10-25 33" fill="none" stroke="#f4fff9" stroke-width="4" stroke-linecap="round" opacity=".78"/>
+      <rect x="679" y="149" width="191" height="119" rx="39" fill="#83a9b5" opacity=".75"/>
+      <rect x="687" y="157" width="175" height="100" rx="33" fill="url(#screen)" stroke="#152d35" stroke-width="1.5"/>
+      <g clip-path="url(#robotEye)">
+        <rect x="687" y="157" width="175" height="100" fill="url(#lines)"/>
+        <rect x="688" y="164" width="172" height="3" fill="#7cebd1" opacity=".45" class="scan"/>
+        <g class="blink" fill="#9cf8e1">
+          <rect x="723" y="188" width="29" height="20" rx="10"/>
+          <rect x="796" y="188" width="29" height="20" rx="10"/>
+        </g>
+        <path d="M761 222q14 11 28 0" stroke="#98e8d7" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <circle cx="711" cy="224" r="3" fill="#f1cf9c" opacity=".75"/><circle cx="837" cy="224" r="3" fill="#f1cf9c" opacity=".75"/>
+      </g>
+    </g>
+    <text x="777" y="382" text-anchor="middle" font-size="10" letter-spacing="2.5" font-weight="700" fill="#b4d4d7">THE LAB COMPANION</text>
+    <!-- Bottom modules -->
+    <g>
+      <rect x="46" y="414" width="330" height="70" rx="10" fill="#142436" stroke="#365367"/>
+      <rect x="62" y="429" width="40" height="40" rx="8" fill="#254750"/>
+      <path d="M69 439h8m-8 0v8m26-8h-8m8 0v8m-26 14h8m-8 0v-8m26 8h-8m8 0v-8" stroke="#b3f4e1" stroke-width="1.7" fill="none"/>
+      <circle cx="82" cy="450" r="5" fill="none" stroke="#b3f4e1" stroke-width="1.7"/>
+      <text x="116" y="444" fill="#edfaf5" font-size="17" font-weight="700">Computer Vision</text>
+      <text x="116" y="465" fill="#9fbac8" font-size="13">Detect · recognize · understand</text>
+    </g>
+    <g>
+      <rect x="395" y="414" width="330" height="70" rx="10" fill="#142436" stroke="#365367"/>
+      <rect x="411" y="429" width="40" height="40" rx="8" fill="#353854"/>
+      <circle cx="422" cy="451" r="3.5" fill="#c1b6fb"/><circle cx="442" cy="439" r="3.5" fill="#c1b6fb"/><circle cx="442" cy="461" r="3.5" fill="#c1b6fb"/>
+      <path d="M422 451l20-12m-20 12 20 10m0-22v22" stroke="#c1b6fb" stroke-width="1.6"/>
+      <text x="465" y="444" fill="#edfaf5" font-size="17" font-weight="700">Intelligent Assistants</text>
+      <text x="465" y="465" fill="#9fbac8" font-size="13">Language models · hybrid search</text>
+    </g>
+    <g>
+      <rect x="744" y="414" width="330" height="70" rx="10" fill="#142436" stroke="#365367"/>
+      <rect x="760" y="429" width="40" height="40" rx="8" fill="#4a403c"/>
+      <path d="M774 443l-7 7 7 7m12-14 7 7-7 7m-3-17-6 20" stroke="#ffd6a4" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="814" y="444" fill="#edfaf5" font-size="17" font-weight="700">Full-Stack Systems</text>
+      <text x="814" y="465" fill="#9fbac8" font-size="13">Interfaces · APIs · data</text>
+    </g>
+  </g>
 </svg>
